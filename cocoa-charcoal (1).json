@@ -1,0 +1,88 @@
+{
+  "name": "Cocoa Charcoal",
+  "description": "Warm charcoal, brown and blush.",
+  "authors": [
+    {
+      "name": "Me",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_BASE_LOWEST": [
+      "#0F0B0D"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#221E22"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#262225"
+    ],
+    "PANEL_BG": [
+      "#181519"
+    ],
+    "CHANNEL_BACKGROUND_DEFAULT": [
+      "#221E22"
+    ],
+    "STANDALONE_CHANNEL_CONTENT_BACKGROUND": [
+      "#221E22"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#181519"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#2B282B"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#3F2E2C"
+    ],
+    "CARD_MUTED_BG": [
+      "#2B282B"
+    ],
+    "TABLEROW_BACKGROUND_DEFAULT": [
+      "#2B282B"
+    ],
+    "EMBED_BACKGROUND": [
+      "#2B282B"
+    ],
+    "MOBILE_ALERT_BACKGROUND_DEFAULT": [
+      "#2B282B"
+    ],
+    "MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT": [
+      "#2B282B"
+    ],
+    "MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT": [
+      "#262225"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+      "#312322"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+      "#3F2E2C"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#181519"
+    ],
+    "MOBILE_TEXT_HEADING_PRIMARY": [
+      "#F8E9E6"
+    ],
+    "TEXT_STRONG": [
+      "#F8E9E6"
+    ],
+    "TEXT_DEFAULT": [
+      "#E8D7D4"
+    ],
+    "TEXT_SUBTLE": [
+      "#C0A5A2"
+    ],
+    "TEXT_MUTED": [
+      "#A38F8E"
+    ],
+    "TEXT_LINK": [
+      "#F0B3A6"
+    ]
+  },
+  "rawColors": {
+    "BLURPLE_50": "#8C625A"
+  },
+  "spec": 2
+}
